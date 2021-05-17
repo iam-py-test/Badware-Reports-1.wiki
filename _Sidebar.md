@@ -1,0 +1,1 @@
+[Reporting malware to Badware reports](https://github.com/iam-py-test/Badware-Reports-1/wiki/Reporting-websites)
